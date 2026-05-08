@@ -1,2 +1,2 @@
-# projecteuler
-Collection of solutions to Project Euler problems
+# ProjectEuler
+Collection of solutions to [Project Euler](https://projecteuler.net/about) problems.
